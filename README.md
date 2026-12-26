@@ -1,0 +1,1 @@
+Reads apt upgradable output piped from the clipboard during invoice billing audits and prints plain text package summaries capped at a max line count.
