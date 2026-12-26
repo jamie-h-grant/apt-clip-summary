@@ -1,0 +1,8 @@
+# jamie-h-grant/apt-clip-summary
+coverage/
+Thumbs.db
+dist/
+.vscode/
+.env.*.local
+*.log
+.DS_Store
